@@ -1,4 +1,4 @@
 Welcome to the activerecord wiki!
 
-__Pages:__
+_Pages:_
 * [[Supported Relationships]] - Information on the supported relationships in ActiveRecord and how to write your own ones.
