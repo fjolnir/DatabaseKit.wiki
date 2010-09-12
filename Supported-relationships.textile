@@ -1,5 +1,6 @@
 h1. ActiveRecord relationships =
 ActiveRecord currently supports the following relationships
+
   * Has One
   * Belongs To
   * Has Many
