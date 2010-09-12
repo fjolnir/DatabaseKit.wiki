@@ -2,3 +2,4 @@ Welcome to the activerecord wiki!
 
 *Pages:*
 * [[Supported Relationships]] - Information on the supported relationships in ActiveRecord and how to write your own ones.
+* "Issue tracker":http://activerecord.lighthouseapp.com/ Our issue tracker on LightHouse 
