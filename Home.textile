@@ -1,1 +1,4 @@
 Welcome to the activerecord wiki!
+
+Pages:
+* SupportedRelationships - Information on the supported relationships in ActiveRecord and how to write your own ones.
