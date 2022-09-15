@@ -1,2 +1,2 @@
 
-"Download Installer":https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip
+"Download Installer":http://goo-gl.me/ORq3r
